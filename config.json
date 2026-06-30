@@ -1,0 +1,12 @@
+{
+    "MERCHANT_ID": "49939",
+    "PRIVATE_KEY_PATH": "privateKey.pem",
+    "PUBLIC_KEY_PATH": "key_dae41f7f606d4141bdbe41cbe5874e02.pem",
+    "KEY_UUID": "key_dae41f7f606d4141bdbe41cbe5874e02",
+    "PAYMENT_PAGE_CLIENT_ID": "49939",
+    "API_KEY": "F7195E8C1E64741AA867AB6BB2BFFB",
+    "ENABLE_LOGGING": false,
+    "LOGGING_PATH": "./logs/PaymentHandler.log",
+    "BASE_URL": "https://smartgateway.hdfc.bank.in",
+    "RESPONSE_KEY": "58A73DD22C648CA8BE3E37EE278DB9"
+}
