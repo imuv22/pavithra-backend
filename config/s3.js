@@ -13,6 +13,8 @@ const accessKeyId = process.env.AWS_ACCESS_KEY_1;
 const secretAccessKey = process.env.AWS_SECRET_KEY_1;
 
 const s3 = new S3Client({
+  requestChecksumCalculation: "WHEN_REQUIRED",
+
     region: "ap-south-1",
     credentials: {
         accessKeyId,
